@@ -11,7 +11,7 @@ Language | Status | Credits/Comments
 -- | -- | --
 en-US | 🟩 Default | Default Language
 zh-CN | 🟦 Coming in next update | Junnaturefox
-ru-ru | 🟦 Coming in next update | Shellgryphon
+ru-RU | 🟦 Coming in next update | Shellgryphon
 
 <!--EndFragment-->
 </body>
