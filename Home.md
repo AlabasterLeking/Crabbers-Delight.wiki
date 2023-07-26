@@ -10,7 +10,8 @@ The wiki will server as a source of information for getting started with the mod
 Language | Status | Credits/Comments
 -- | -- | --
 en-US | 🟩 Default | Default Language
-zh-CN | 🟩 Done | Junnaturefox
+zh-CN | 🟦 Coming in next update | Junnaturefox
+ru-ru | 🟦 Coming in next update | Shellgryphon
 
 <!--EndFragment-->
 </body>
