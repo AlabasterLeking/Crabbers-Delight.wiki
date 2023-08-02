@@ -1,5 +1,3 @@
-# Catching Seafood
-
 To catch seafood, you will need one of three things:
 
 1. A fishing pole
