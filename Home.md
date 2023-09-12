@@ -12,7 +12,8 @@ Language | Status | Credits/Comments
 en-US | 🟩 Default | Default Language
 zh-CN | 🟩 As of 1.0.2 | Junnaturefox
 ru-RU | 🟩 As of 1.0.2 | Shellgryphon
-uk-UA | 🟦 Coming in next update | unroman
+uk-UA | 🟩 As of 1.1.0 | unroman
+da-DK | 🟦 Coming in next update | mikei_42
 
 <!--EndFragment-->
 </body>
