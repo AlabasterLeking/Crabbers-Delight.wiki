@@ -4,9 +4,9 @@ The wiki will server as a source of information for getting started with the mod
 
 ## Current Translation Availability:
 
-🟧 Default: This translation is always available at release of new version
-🟩 Done: This translation is complete and up to date with the newest version
-🟦 Partial: This translation exists, but is currently missing lines from the latest updates
+* 🟧 Default: This translation is always available at release of new version
+* 🟩 Done: This translation is complete and up to date with the newest version
+* 🟦 Partial: This translation exists, but is currently missing lines from the latest updates
 
 <html><body>
 <!--StartFragment-->
