@@ -1,8 +1,12 @@
 Welcome to the **Crabber's Delight** wiki!
 
-The wiki will server as a source of information for getting started with the mod and using it.
+The wiki will serve as a source of information for getting started with Crabber's Delight
 
-## Current Translation Availability:
+## Translations
+
+As the mod is developed, translations may not always be fully up to date, or entire languages may be missing. If you would like to submit a translation, or modify a existing one, please submit a pull request or send me a message via Discord and it will get added to the next update
+
+### Current Translation Availability:
 
 * 🟧 Default: This translation is always available at release of new version
 * 🟩 Done: This translation is complete and up to date with the newest version
